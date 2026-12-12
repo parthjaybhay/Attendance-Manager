@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎓 Attendance Manager</h1>
+      <p>Track your 75% engineering attendance criteria effortlessly</p>
+      <div class="overall-card">
+        <span>Overall Attendance:</span>
+        <strong id="overall-percentage">0%</strong>
+      </div>
+    </header>
+
+    <form id="subject-form" class="add-form">
+      <input 
+        type="text" 
+        id="subject-name" 
+        placeholder="Subject Name (e.g., Engineering Maths)" 
+        required 
+      />
+      <input 
+        type="number" 
+        id="initial-attended" 
+        placeholder="Attended (optional)" 
+        min="0" 
+      />
+      <input 
+        type="number" 
+        id="initial-total" 
+        placeholder="Total Classes (optional)" 
+        min="0" 
+      />
+      <button type="submit">+ Add Subject</button>
+    </form>
+
+    <main id="subjects-list" class="subjects-grid">
+      <!-- Subject cards will be injected here by JavaScript -->
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
